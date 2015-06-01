@@ -1,1 +1,3 @@
 * [Design Workshop](https://docs.google.com/document/d/1X9utIdD9dN9fA9O1ZNGjMsqo312ky-EJIbO8IV1-8bg) that [@LauraReynal](https://github.com/LauraReynal) created and delivered in workshops in Spring 2015. Includes using paper assets to **construct a story** you've made up, or a variant of one you've heard.
+
+* [Content ideas](https://docs.google.com/spreadsheets/d/1Ab53yEZKTlXw47ISP1HewAcL1kOwyczsZDy9ueogURY) for use in scenarios where people need ideas for projects to create using Webmaker. Consists of **ideas for content we've thought of or gathered from research** that we feel are **fitting examples of Webmaker features/platform**.
