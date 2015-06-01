@@ -1,0 +1,1 @@
+* [Design Workshop](https://docs.google.com/document/d/1X9utIdD9dN9fA9O1ZNGjMsqo312ky-EJIbO8IV1-8bg) that [@LauraReynal](https://github.com/LauraReynal) created and delivered in workshops in Spring 2015. Includes using paper assets to **construct a story** you've made up, or a variant of one you've heard.
