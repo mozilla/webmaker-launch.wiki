@@ -1,5 +1,7 @@
-* PR & Media: Tips for running a PR campaign in your local community, including blogging about Webmaker, how to put together a pitch and identifying the right media contacts. 
+* [PR & Media](https://docs.google.com/document/d/13Ie2_xMYw2iqb_m3uHCqGSkSWFE_yH6jceYwzOHDPiY/edit): Tips for running a PR campaign in your local community, including blogging about Webmaker, how to put together a pitch and identifying the right media contacts. 
 
-* Social Media: Best practices and sample FB & twitter content for promoting Webmaker on various social media platforms.
+* [Social Media](https://docs.google.com/document/d/1LYAqg2dD8x9fdWzGJr9h29AHZ-NK4b3bEYQhyEdA0fw/edit): Best practices and sample FB & twitter content for promoting Webmaker on various social media platforms.
 
-* Events & Street Teams: A "how-to" for putting together both informal and formal engagements to promote Webmaker in your community. 
+* [Events & Street Teams](https://docs.google.com/document/d/1mtbKi2sK6xek6m95fGvfZVLsSRl0u9ohvmwTUsI31NY/edit): A "how-to" for putting together both informal and formal engagements to promote Webmaker in your community. 
+
+For additional marketing guides or for support on a campaign you'd like to run contact @kevzawacki or @hpauljohnson
