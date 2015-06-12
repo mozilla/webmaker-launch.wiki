@@ -4,4 +4,4 @@
 
 * [Events & Street Teams](https://docs.google.com/document/d/1mtbKi2sK6xek6m95fGvfZVLsSRl0u9ohvmwTUsI31NY/edit): A "how-to" for putting together both informal and formal engagements to promote Webmaker in your community. 
 
-For additional marketing guides or for support on a campaign you'd like to run contact @kevzawacki or @hpauljohnson
+For additional marketing guides or for support on a campaign you'd like to run contact [@kevzawacki](https://github.com/kevzawacki) or [@hpauljohnson](https://github.com/hpauljohnson)
