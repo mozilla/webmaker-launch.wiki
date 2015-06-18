@@ -13,7 +13,7 @@
 
 
 #### Localization
-* Transifex 
+* Should have something on Transifex *very* soon.
 * Might have some content that needs translating, not in Transifex (like marketing material).
   *  What's the best way to deliver that?
 
