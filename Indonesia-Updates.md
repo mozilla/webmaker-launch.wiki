@@ -1,5 +1,6 @@
 ### June 19, 2015
 * Scheduling a weekly call for Friday at 9PM Jakarta (10AM ET)
+* A calendar for us to share! https://www.google.com/calendar/embed?src=mozilla.com_khg58no7gnpj7bqinh9hok4shc%40group.calendar.google.com&ctz=America/Toronto
 
 #### Content
 * For reference, Activities and Workshops wiki: https://github.com/mozilla/webmaker-launch/wiki/Activities-and-Workshops
