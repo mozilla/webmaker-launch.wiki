@@ -3,7 +3,7 @@
 
 #### Content
 * For reference, Activities and Workshops wiki: https://github.com/mozilla/webmaker-launch/wiki/Activities-and-Workshops
-* We should come up with a plan to reach the smaller goal: 50 featured content
+* We should come up with a plan to reach the smaller goal: **50 featured**
   * Workshops!
 
 #### Social Media, PR & Marketing
