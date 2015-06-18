@@ -12,7 +12,6 @@
 * For Social Media, we put together a calendar for Facebook/Twitter
 * Kevin will be reachable over the next two weeks to help plan and answer questions.
 
-
 #### Localization
 * Should have something on Transifex *very* soon.
 * Might have some content that needs translating, not in Transifex (like marketing material).
@@ -23,5 +22,11 @@
   * Definitely aware that Ramadan is a bad time for it.
 * We will have access to the Firefox snippet on ________.
   * This should inform the launch date.
+
+#### Budget
+
+#### Swag
+
+#### Logo and other assets
 
 (ﾉಠ,ಠ)ﾉ*:・ﾟ✧︵ ┻━┻
