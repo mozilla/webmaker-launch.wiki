@@ -6,3 +6,4 @@
 * [Webmaker nightly build](http://mzl.la/webmaker-nightly) — most feature complete, may have bugs, updated nightly
 * [Webmaker release build](http://mzl.la/webmaker-release) — most stable, updated fortnightly
 * [Digital Assets](https://drive.google.com/drive/folders/0B-7F6kqkuFwdd21idkEwaFZwaEk) (Google Drive folder)
+* [Localization](Localization) — information about localization for the whole platform supporting Webmaker
