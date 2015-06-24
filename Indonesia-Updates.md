@@ -1,3 +1,9 @@
+### June 24, 2015
+#### Localization
+* New details on localization are available here: https://github.com/mozilla/webmaker-launch/wiki/Localization
+* Fortunately, Indonesian L10n Team have localized both webmaker-mailroom and webmaker-android before the article was published.
+* Looking forward to 'webmaker landing page' and 'Google Play Store' material to be localized 
+
 ### June 19, 2015
 * Scheduling a weekly call for Friday at 9PM Jakarta (10AM ET)
 * A calendar for us to share! https://www.google.com/calendar/embed?src=mozilla.com_khg58no7gnpj7bqinh9hok4shc%40group.calendar.google.com&ctz=America/Toronto
