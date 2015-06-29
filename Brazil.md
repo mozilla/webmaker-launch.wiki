@@ -10,5 +10,7 @@ __Weekly Updates__: https://github.com/mozilla/webmaker-launch/wiki/Brazil-Updat
 ## Events
 
 #### FISL
+TBD
 
 #### Campus Party
+TBD
