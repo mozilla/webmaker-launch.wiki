@@ -10,7 +10,7 @@ __Weekly Updates__: https://github.com/mozilla/webmaker-launch/wiki/Brazil-Updat
 ## Events
 
 #### FISL
-TBD
+* Planning issue: https://github.com/mozilla/webmaker-launch/issues/72
 
 #### Campus Party
 TBD
