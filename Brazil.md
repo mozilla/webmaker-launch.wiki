@@ -1,4 +1,5 @@
 __Issues__: https://github.com/mozilla/webmaker-launch/labels/Brazil
+
 __Weekly Updates__: https://github.com/mozilla/webmaker-launch/wiki/Brazil-Updates
 
 ## Comms
