@@ -19,6 +19,7 @@
 * Thanks to @fauzanalfi and @kelimuttu for quick turnaround, especially on poster details.
 * More to come. Would love your help again very soon.
   * Is it ok to keep dropping things in https://github.com/mozilla/webmaker-launch/issues/47 ?
+* Reviews for webmaker-strings (https://github.com/mozilla/webmaker-launch/issues/47#issuecomment-118091285)
 
 #### Partnerships
 * Will send out proposal to a couple institutions to plan for school visits and workshops
