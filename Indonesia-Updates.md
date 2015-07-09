@@ -1,4 +1,4 @@
-### July 3, 2015
+## July 3, 2015
 
 #### Team 1: Content
 
@@ -48,7 +48,7 @@ them as a sponsor for our roadshow to schools in August. (Dari Ina melalui Teleg
 
 
 
-### July 2, 2015
+## July 2, 2015
 #### Materials
 * Working on a better content activity, which will be part of Maker Party
   * @secretrobotron will have that done and on github by next Friday
@@ -96,7 +96,7 @@ them as a sponsor for our roadshow to schools in August. (Dari Ina melalui Teleg
 * Ina has buttons, shirts, and stickers in her bag :)
 
 
-### June 24, 2015
+## June 24, 2015
 #### Localization
 * New details on localization are available here: https://github.com/mozilla/webmaker-launch/wiki/Localization
 * Fortunately, Indonesian L10n Team (and some dedicated Mozillians) have localized both webmaker-mailroom and webmaker-android before the article was published.
