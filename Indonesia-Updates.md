@@ -1,3 +1,53 @@
+### July 3, 2015
+
+#### Team 1: Content
+
+*Deryan and Yofie*
+
+* The team has not worked on anything yet. Indonesia is currently in the middle of a long school holiday (and also the upcoming Eid al-Fitr holiday), so the team is waiting until the new term starts. School will be starting on June 27th 2015. (Belum ngerjain apa-apa karena nungguin anak sekolah masuk lagi, setelah liburan panjang dan libur Lebaran. Masuk sekolah tanggal 27 Juni 2015.)
+Rara suggested that the team should work on some contents and app anyway, so by the time they are ready to visit the schools, we will already have several usable contents that we can showcase. (Usul dari Rara, mulai aja bikin content dan app supaya ada showcase untuk launching dan kunjungan ke sekolah2)
+
+#### Team 2: Webmaker Tutorials and School Presentation
+
+*No one from the team was present during the meeting. (Tidak ada yang hadir)*
+
+
+#### Team 3: Partnerships and Celebrity Endorsements
+
+* Update from Dian Ina through Telegram: After I get back to Indonesia, we (Ina and Belutz) will send a proposal to Telkomsel, so we can have *
+them as a sponsor for our roadshow to schools in August. (Dari Ina melalui Telegram: setelah balik, kami akan kirim proposal ke telkomsel buat mereka jadi sponsor kunjungan ke sekolah-sekolah bulan agustus)
+
+#### Team 4: Localization
+
+*Fauzan*
+
+* Localization for Webmaker App for Android is 90 percent finished, the poster has been localized as well. The rest that have not been localized are Webmaker landing page and the Webmaker App for Android description for Google Play Store. Both items are still awaiting material from Bobby(?). (Pelokalan untuk Webmaker App for Android sudah 90% selesai, poster sudah dilokalkan, yang belum tinggal mailroom(?) dan halaman Webmaker App for Android di Play Store (?))
+
+#### Team 5: Social Media and Communication
+
+*Deryan*
+
+* Arief has contacted one of the staff through GitHub. They are still waiting for the right time to have a call with the team. (Arief sudah mengontak salah satu staff (?) melalui GitHub, mereka sedang menunggu waktu yang tepat untuk call.)
+
+#### Team 6: Mozilla Clubs
+
+*Fauzan*
+
+* Fauzan is unable to give updates, because he is focused on his works in team 4 (localization).Fauzan tidak bisa kasih update karena fokus ke pelokalan (tim 4). 
+* No one from team 6 was present at the meeting beside Fauzan. (Selain Fauzan, tidak ada yang hadir)
+
+#### Team 7: Launch Event
+
+*Rara*
+
+* We're presented with the choice of holding the event in Jakarta with 300 people, or holding several small events in various cities in Indonesia (using the concept of MozKopdar). (Event akan diadakan dengan 300 orang undangan di Jakarta, dan beberapa event kecil di beberapa kota di Indonesia (dengan konsep MozKopdar))
+* William Q suggested that we can file a budget through the Reps budget. Other meeting attendee argued that there are too much bureaucracy in the Reps budget request, and it will take some time to get the funding on the exact time that we need. (William Q mengusulkan bahwa untuk budgeting bisa melalui budget Reps. Ada sanggahan bahwa melalui budget Reps terlalu banyak birokrasi, takutnya terlalu lama.)
+* William Q and Bobby will get a follow up on the budget, but they ask us to be creative. (William Q dan Bobby akan follow up tentang ini (be creative!) :D)
+* The launch event date has not been settled, because we need to wait for the Webmaker App launch in Play Store first. We're still waiting for the exact date from Bobby and William. (Tanggal pelaksanaan belum diketahui, karena disesuaikan dengan tanggal launch Webmaker App di Play Store, menunggu jadwal dari Bobby dan William.)
+
+
+
+
 ### July 2, 2015
 #### Materials
 * Working on a better content activity, which will be part of Maker Party
