@@ -3,7 +3,7 @@ __Issues__: https://github.com/mozilla/webmaker-launch/labels/Indonesia
 __Weekly Updates__: https://github.com/mozilla/webmaker-launch/wiki/Indonesia-Updates
 
 ## General Info
-* Covering multiple cities, including Jakarta, Yogyakarta, Bandung, Makassar, Malang, Surabaya
+* Covering multiple cities, including Jakarta, Semarang, Bandung, Makassar, Surabaya
 * There are people in each of these cities who can organize and execute events/workshops
 
 ## Comms
