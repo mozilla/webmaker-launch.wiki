@@ -24,3 +24,7 @@ We're stil figuring out how to do this well with the community. Stay tuned.
 
 (TBD)
 
+#### Social Media
+
+@KevZawacki has prepared some messages that people can use to talk about Webmaker on social media.
+https://docs.google.com/spreadsheets/d/1tWRmjYW_DUH-YhpmsF5rcbHPeSF6eeu-3Yy-_FdTcvU/edit#gid=443327769
