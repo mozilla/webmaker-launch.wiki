@@ -7,3 +7,4 @@
 * ~~[Webmaker nightly build](http://mzl.la/webmaker-nightly) — most feature complete, may have bugs, updated nightly~~
 * [Digital Assets](https://drive.google.com/drive/folders/0B-7F6kqkuFwdd21idkEwaFZwaEk) (Google Drive folder)
 * [Localization](Localization) — information about localization for the whole platform supporting Webmaker
+* [Metrics Dashboard](https://mozillafoundation.geckoboard.com/dashboards/9D4FB715343B2AE5) — a dashboard for locales and projects split up by locale
