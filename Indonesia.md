@@ -13,6 +13,9 @@ __Weekly Updates__: https://github.com/mozilla/webmaker-launch/wiki/Indonesia-Up
 
 ## Events
 
+#### Content
+* List of content to be used in tutorials, events, social media, etc.: https://docs.google.com/spreadsheets/d/147Cq03evgpTSC7E0_Svy5Y-32N85273sMKsAsZ2xwBM
+
 #### Launch Event
 * Between August 10th-14th
 * Coming up with the format for this — depends on budgeting and organizational resources
