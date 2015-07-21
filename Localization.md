@@ -10,7 +10,9 @@ https://www.transifex.com/projects/p/webmaker/resource/user_createdjson/
 #### webmaker-android
 Strings for the Webmaker app!
 
-https://www.transifex.com/projects/p/webmaker/resource/webmaker-stringsxml/
+https://www.transifex.com/projects/p/webmaker/resource/webmaker-core/
+
+Note: We were using an older file, but we've since switch to a better, YAML system. Please use the link above.
 
 @k88hudson has prepared a QA checklist for going through these strings so context is clear: https://gist.github.com/k88hudson/16e0b6a720f33e1f7c3e
 
@@ -20,9 +22,14 @@ Splash page on beta.webmaker.org
 (TBD)
 
 #### Google Play Store
-We're stil figuring out how to do this well with the community. Stay tuned.
+Strings used on our Google Play store entry.
 
-(TBD)
+https://www.transifex.com/projects/p/webmaker/resource/google-play/
+
+#### Webmaker.org landing page
+The landing page on webmaker.org.
+
+https://www.transifex.com/projects/p/webmaker/resource/betawebmakerorg/
 
 #### Social Media
 
