@@ -21,10 +21,12 @@ Strings used on our Google Play store entry.
 
 https://www.transifex.com/projects/p/webmaker/resource/google-play/
 
-#### Webmaker.org landing page
+#### Webmaker.org landing page and browser player
 The landing page on webmaker.org.
 
 https://www.transifex.com/projects/p/webmaker/resource/betawebmakerorg/
+
+Note: **This includes strings for the in-browser player.**
 
 #### Social Media
 
