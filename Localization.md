@@ -16,11 +16,6 @@ Note: We were using an older file, but we've since switch to a better, YAML syst
 
 @k88hudson has prepared a QA checklist for going through these strings so context is clear: https://gist.github.com/k88hudson/16e0b6a720f33e1f7c3e
 
-#### webmaker landing page
-Splash page on beta.webmaker.org
-
-(TBD)
-
 #### Google Play Store
 Strings used on our Google Play store entry.
 
