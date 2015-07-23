@@ -1,3 +1,7 @@
+**See etherpad for most recent updates**: https://etherpad.mozilla.org/indonesia-is-cool
+
+-----
+
 ## July 3, 2015
 
 #### Team 1: Content
