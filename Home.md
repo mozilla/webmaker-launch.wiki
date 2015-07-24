@@ -8,3 +8,4 @@
 * [Digital Assets](https://drive.google.com/drive/folders/0B-7F6kqkuFwdd21idkEwaFZwaEk) (Google Drive folder)
 * [Localization](Localization) — information about localization for the whole platform supporting Webmaker
 * [Metrics Dashboard](https://mozillafoundation.geckoboard.com/dashboards/9D4FB715343B2AE5) — a dashboard for locales and projects split up by locale
+* [QA](https://github.com/mozilla/webmaker-core/wiki/Webmaker-QA-Tasks) - QA tasks for testing Webmaker app and its platform
